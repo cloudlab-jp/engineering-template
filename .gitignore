@@ -1,0 +1,65 @@
+# Operating System
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDEs
+
+.vscode/
+.idea/
+
+# Logs
+
+*.log
+
+# Environment
+
+.env
+.env.*
+
+# Terraform
+
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# AWS SAM
+
+.aws-sam/
+
+# Python
+
+**pycache**/
+*.pyc
+.venv/
+venv/
+
+# Node.js
+
+node_modules/
+
+# Coverage
+
+coverage/
+.coverage
+
+# Build
+
+dist/
+build/
+
+# Temporary files
+
+tmp/
+temp/
+
+# macOS
+
+.AppleDouble
+.LSOverride
